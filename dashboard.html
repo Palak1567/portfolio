@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Portfolio System</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>Port<span>Folio.</span></h2>
+
+        <ul>
+            <li><a href="#dashboard">🏠 Dashboard</a></li>
+            <li><a href="#profile">👤 My Profile</a></li>
+            <li><a href="#resume">📄 Upload Resume</a></li>
+            <li><a href="#connections">🤝 Connections</a></li>
+            <li><a href="#settings">⚙️ Settings</a></li>
+        </ul>
+
+        <button id="logoutBtn">Logout</button>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <section id="dashboard">
+
+            <h1 id="welcomeText">Welcome!</h1>
+            <p>Manage your portfolio from here.</p>
+
+        </section>
+
+        <!-- Profile Section -->
+        <section class="card" id="profile">
+
+            <h2>My Profile</h2>
+
+            <form id="profileForm">
+
+                <input type="text" id="profileName"
+                       placeholder="Full Name" required>
+
+                <input type="email" id="profileEmail"
+                       placeholder="Email" required>
+
+                <input type="text" id="profileCity"
+                       placeholder="City" required>
+
+                <input type="text" id="profileSkills"
+                       placeholder="Skills (Example: HTML, CSS, Java)">
+
+                <textarea id="profileAbout"
+                          placeholder="About Yourself"></textarea>
+
+                <button type="submit">Save Profile</button>
+
+            </form>
+
+        </section>
+
+        <!-- Resume Section -->
+        <section class="card" id="resume">
+
+            <h2>Resume Management</h2>
+
+            <label>Select Your Resume</label>
+
+            <input type="file" id="resumeFile"
+                   accept=".pdf,.doc,.docx">
+
+            <div id="resumeMessage"></div>
+
+            <div class="resume-buttons">
+                <button id="viewResumeBtn">View Resume</button>
+                <button id="downloadResumeBtn">Download Resume</button>
+            </div>
+
+        </section>
+
+        <!-- Connections Section -->
+        <section class="card" id="connections">
+
+            <h2>Connections</h2>
+
+            <div class="search-box">
+                <input type="text" id="searchUser"
+                       placeholder="Search users by name or city">
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div id="userList"></div>
+
+            <h3>My Connections</h3>
+            <div id="myConnections"></div>
+
+        </section>
+
+        <!-- Settings -->
+        <section class="card" id="settings">
+
+            <h2>Settings</h2>
+            <p>Account settings will be available here.</p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
